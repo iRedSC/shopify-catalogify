@@ -1,0 +1,21 @@
+{
+  "name": "catalog-generator",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "generate": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "get-product-types": "bun run scripts/get-product-types.ts",
+    "install-chrome": "bunx puppeteer browsers install chrome"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
